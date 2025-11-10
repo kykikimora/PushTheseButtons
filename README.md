@@ -10,4 +10,4 @@ How do I keep my place in a project?
 
 The README is for declaring the intent, the goal for a repo.
 
-The goal of this repo is to create excellent buttons.
+The goal of this repo is to create excellent buttons. I want to better understand how webpages are basically just boxes within boxes, so I'll be exploring that through design as well.

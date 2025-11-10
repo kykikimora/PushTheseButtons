@@ -1,0 +1,26 @@
+button {
+    display: inline-block;
+    background-color: cornflowerblue;
+    color: rgb(251, 245, 202);
+    padding: 15px 30px;
+    text-align: center;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 50px 15px 15px 50px;
+    box-shadow: 5px 5px #333;
+    margin: 10px;
+}
+
+.warmButton1 {
+    background-color: goldenrod;
+    color: rgb(47, 1, 1);
+    padding: 15px 30px;
+    text-align: center;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 50px 15px 15px 50px;
+    box-shadow: 5px 5px #cf701d;
+    margin: 10px;
+}
